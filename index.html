@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0e">
+<title>DEMON STORE</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b0e;--card:#15151b;--tx:#f3f3f6;--mu:#9494a3;--ac:#e5232e;--ac2:#ff5a4f;--bd:#292932;--ok:#1b9b65;--warn:#c58a25;box-sizing:border-box}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--tx);font-family:Tajawal,Tahoma,sans-serif;line-height:1.65}
+header{position:sticky;top:0;background:#0b0b0eeF;backdrop-filter:blur(12px);border-bottom:1px solid var(--bd);z-index:5}
+.nav{max-width:1050px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 16px;gap:12px}
+.logo{font-weight:800;letter-spacing:2px;font-size:20px;white-space:nowrap}.logo b{color:var(--ac)}
+main{max-width:1050px;margin:auto;padding:18px 16px;min-height:70vh}
+button{font:inherit}.btn{font-weight:700;background:var(--ac);color:#fff;border:0;border-radius:10px;padding:10px 15px;cursor:pointer;display:inline-flex;align-items:center;gap:7px;justify-content:center;transition:.15s}
+.btn:hover{background:var(--ac2)}.btn:disabled{opacity:.5;cursor:not-allowed}.btn.g{background:transparent;color:var(--tx);border:1px solid var(--bd)}.btn.g:hover{background:var(--card)}.btn.sm{padding:5px 10px;font-size:13px}.btn.w{width:100%}.btn.green{background:var(--ok)}.btn.blue{background:#5865f2}
+.hero{border-radius:20px;padding:42px 24px;margin-bottom:18px;color:#fff;background:radial-gradient(circle at 20% 0,#ff3b3b55,transparent 55%),linear-gradient(135deg,#1b0508,#6a0710 60%,#b3121c)}
+.hero h1{margin:0 0 5px;font-size:clamp(28px,6vw,40px);letter-spacing:3px}.hero p{margin:0 0 18px;opacity:.88}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:11px}.card{background:var(--card);border:1px solid var(--bd);border-radius:15px;padding:15px}
+.feat .card{display:flex;gap:11px;align-items:flex-start}.fi{width:40px;height:40px;border-radius:12px;background:#e5232e20;color:var(--ac);display:grid;place-items:center;flex:none;font-size:20px}
+.mu{color:var(--mu);font-size:13px}h2{margin:26px 0 12px;font-size:21px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:13px}
+.p{padding:0;overflow:hidden;display:flex;flex-direction:column;transition:.15s}.p:hover{transform:translateY(-3px);border-color:var(--ac)}
+.ph{aspect-ratio:4/3;background:linear-gradient(135deg,#2a0b0e,#7d0f18);display:grid;place-items:center;color:#ffffffaa;font-size:42px;font-weight:800;position:relative;overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover}
+.bd{position:absolute;top:8px;inset-inline-start:8px;display:flex;gap:4px}.tag{background:var(--ac);color:#fff;border-radius:7px;padding:1px 8px;font-size:12px;font-weight:700}.tag.k{background:#000b}
+.pb{padding:12px;display:flex;flex-direction:column;gap:6px;flex:1}.pr{font-weight:800}.old{color:var(--mu);text-decoration:line-through;font-size:13px;margin-inline-start:6px;font-weight:400}
+input,select,textarea{font:inherit;width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);margin:4px 0}
+textarea{min-height:85px;resize:vertical}input:focus,textarea:focus,select:focus{outline:2px solid var(--ac);border-color:transparent}
+.row{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--bd);flex-wrap:wrap}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px}.chips .btn{white-space:nowrap}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}.pm{border:2px solid var(--bd);border-radius:12px;padding:10px;text-align:center;cursor:pointer;background:var(--bg);display:flex;flex-direction:column;align-items:center;gap:4px;font-size:14px}.pm.on{border-color:var(--ac);background:#e5232e18}
+details{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 16px;margin-bottom:8px}summary{cursor:pointer;font-weight:700}
+footer{border-top:1px solid var(--bd);margin-top:36px;padding:26px 16px;text-align:center}.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--bd);border-radius:8px;padding:5px 11px;margin:3px;font-size:13px;background:var(--card)}
+.ov{position:fixed;inset:0;background:#000b;display:flex;align-items:flex-end;justify-content:center;z-index:20;padding:0}.sh{background:var(--bg);width:100%;max-width:540px;max-height:92%;overflow:auto;border-radius:20px 20px 0 0;padding:18px;border:1px solid var(--bd)}
+.tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}a{color:#ff777d}.empty{text-align:center;padding:25px;color:var(--mu)}
+@media(min-width:650px){.ov{align-items:center;padding:18px}.sh{border-radius:18px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="logo">DEMON <b>STORE</b></div><div id="hb" style="display:flex;gap:8px"></div></div></header>
+<main id="app"></main><div id="modal"></div>
+<script>
+"use strict";
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=n=>Number(n||0).toLocaleString("en-US")+" د.ع";
+const PAYS={qi:{n:"كي كارد (ماستر كارد)",i:"💳"},asia:{n:"آسيا",i:"📱"},ather:{n:"أثير",i:"📲"},itunes:{n:"آيتونز",i:"🎵"}};
+const KEY="demon_store_local_v1";
+let data={products:[],orders:[],settings:{discord:"",qi:"",asia:"",ather:"",itunes:""},adminHash:"",adminReady:false};
+let cart={},me=null,isAdmin=false,cat="الكل",q="",pay="qi",tab="orders";
+function load(){
+ try{const saved=JSON.parse(localStorage.getItem(KEY)||"null");if(saved)data={...data,...saved,settings:{...data.settings,...(saved.settings||{})}};cart=JSON.parse(localStorage.getItem(KEY+"_cart")||"{}");me=JSON.parse(localStorage.getItem(KEY+"_me")||"null")}catch(e){console.warn(e)}
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(data));localStorage.setItem(KEY+"_cart",JSON.stringify(cart));localStorage.setItem(KEY+"_me",JSON.stringify(me));return true}catch(e){alert("مساحة التخزين ممتلئة. حاول حذف بعض الصور أو المنتجات.");return false}}
+const view=()=>location.hash==="#admin"?"admin":"store";
+function render(){
+ const a=$("#app");
+ if(view()==="admin"){isAdmin?renderAdmin(a):renderLogin(a);$("#hb").innerHTML='<button class="btn g sm" onclick="location.hash=\'\'">المتجر</button>';return}
+ const count=Object.values(cart).reduce((x,y)=>x+y,0);
+ $("#hb").innerHTML=`<button class="btn g sm" onclick="${me?"openAcc()":"openLogin()"}">♙ ${me?esc(me.name):"تسجيل الدخول"}</button><button class="btn sm" onclick="openCart()">🛒 ${count}</button>`;
+ const cats=["الكل",...new Set(data.products.map(p=>p.cat).filter(Boolean))];
+ const list=data.products.filter(p=>(cat==="الكل"||p.cat===cat)&&(!q||p.name.toLowerCase().includes(q.toLowerCase())));
+ const offers=data.products.filter(p=>p.old>p.price&&p.price>0);
+ let h=`<div class="hero"><h1>DEMON STORE</h1><p>وجهتكم للمنتجات الرقمية بأسعار تنافسية وتسليم سريع</p><button class="btn" onclick="document.getElementById('prods').scrollIntoView({behavior:'smooth'})">تصفح المنتجات</button></div>`;
+ h+=`<div class="feat">${[["⚡","تسليم سريع","يوصلك بعد الدفع عبر تذكرة في الدسكورد"],["🛡","دفع آمن","راجع بيانات الدفع قبل تأكيد الطلب"],["↻","تعويض سهل","راجع شروط الضمان قبل الشراء"],["✉","دعم متواصل","تواصل معنا عبر الدسكورد"]].map(f=>`<div class="card"><div class="fi">${f[0]}</div><div><b>${f[1]}</b><div class="mu">${f[2]}</div></div></div>`).join("")}</div>`;
+ if(offers.length)h+=`<h2>العروض</h2><div class="grid">${offers.map(card).join("")}</div>`;
+ h+=`<h2 id="prods">منتجاتنا</h2><input id="sq" placeholder="ابحث عن منتج" value="${esc(q)}" oninput="q=this.value;const pos=this.selectionStart;render();$('#sq').focus();$('#sq').setSelectionRange(pos,pos)"><div class="chips">${cats.map(c=>`<button class="btn sm ${c===cat?"":"g"}" onclick="cat=${JSON.stringify(c)};render()">${esc(c)}</button>`).join("")}</div>`;
+ h+=list.length?`<div class="grid">${list.map(card).join("")}</div>`:`<div class="empty">ماكو منتجات حاليا</div>`;
+ const dl=data.settings.discord?` <a href="${esc(data.settings.discord)}" target="_blank" rel="noopener">اضغط هنا</a>`:"";
+ h+=`<h2>أسئلة شائعة</h2><details><summary>كيف أستلم طلبي؟</summary><p>بعد إتمام الطلب تواصل معنا عبر الدسكورد${dl} وراح يتم التحقق من الدفع والتسليم.</p></details><details><summary>ما هي سياسة الضمان؟</summary><p>تختلف شروط الضمان حسب المنتج. تواصل مع الإدارة قبل الشراء.</p></details><details><summary>أقدر أغير المنتج بعد الدفع؟</summary><p>تواصل مع الإدارة قبل تنفيذ الطلب.</p></details><details><summary>شنو طرق الدفع؟</summary><p>كي كارد، آسيا، أثير، وآيتونز. تأكد من تفاصيل التحويل قبل الدفع.</p></details>`;
+ h+=`<footer><div class="logo">DEMON <b>STORE</b></div><div style="margin:10px 0">${Object.values(PAYS).map(p=>`<span class="chip">${p.i} ${p.n}</span>`).join("")}</div><div class="mu">© 2026 DEMON STORE. جميع الحقوق محفوظة</div><p class="mu"><a href="#admin">دخول الإدارة</a></p></footer>`;
+ a.innerHTML=h;
+}
+function card(p){
+ const off=p.old>p.price?`<span class="tag">-${Math.round((1-p.price/p.old)*100)}%</span>`:"";
+ const img=p.img?`<img src="${p.img}" alt="${esc(p.name)}">`:esc((p.name||"?").trim().charAt(0));
+ return `<div class="card p"><div class="ph">${img}<div class="bd">${off}${p.tag?`<span class="tag k">${esc(p.tag)}</span>`:""}</div></div><div class="pb"><div>${esc(p.name)}</div><div><span class="pr">${fmt(p.price)}</span>${p.old>p.price?`<span class="old">${fmt(p.old)}</span>`:""}</div><button class="btn sm" style="margin-top:auto" onclick="add('${esc(p.id)}')">🛒 أضف للسلة</button></div></div>`;
+}
+function add(id){cart[id]=(cart[id]||0)+1;save();render()}
+const modal=h=>$("#modal").innerHTML=`<div class="ov" onclick="if(event.target===this)closeM()"><div class="sh">${h}</div></div>`;
+function closeM(){$("#modal").innerHTML=""}
+function openLogin(){modal(`<h2 style="margin-top:0">تسجيل الدخول</h2><p class="mu">دخول محلي لهذا المتصفح فقط</p><input id="lm" type="email" placeholder="البريد الإلكتروني"><button class="btn w" onclick="loginMail()">المتابعة بالإيميل</button><p class="mu" style="text-align:center">أو</p><input id="ld" placeholder="يوزر الدسكورد"><button class="btn blue w" onclick="loginDc()">المتابعة بالدسكورد</button><p id="lg" class="mu"></p>`)}
+function loginMail(){const e=$("#lm").value.trim();if(!/^\S+@\S+\.\S+$/.test(e)){$("#lg").textContent="اكتب إيميل صحيح";return}me={type:"email",id:e,name:e.split("@")[0]};save();closeM();render()}
+function loginDc(){const d=$("#ld").value.trim();if(d.length<2){$("#lg").textContent="اكتب يوزر الدسكورد";return}me={type:"discord",id:d,name:d};save();closeM();render()}
+function openAcc(){modal(`<h2 style="margin-top:0">حسابي</h2><div class="card">${me.type==="email"?"✉":"🎮"} ${esc(me.id)}</div><br><button class="btn g w" onclick="me=null;save();closeM();render()">تسجيل الخروج</button>`)}
+function openCart(){
+ const items=Object.entries(cart).map(([id,n])=>({p:data.products.find(x=>x.id===id),q:n})).filter(x=>x.p);
+ const total=items.reduce((s,x)=>s+x.p.price*x.q,0);let h=`<h2 style="margin-top:0">السلة</h2>`;
+ if(!items.length)h+=`<p class="mu">السلة فارغة.</p>`;
+ else{
+  h+=items.map(x=>`<div class="row"><span>${esc(x.p.name)}</span><span><button class="btn g sm" onclick="qty('${esc(x.p.id)}',-1)">−</button> ${x.q} <button class="btn g sm" onclick="qty('${esc(x.p.id)}',1)">+</button></span><b>${fmt(x.p.price*x.q)}</b></div>`).join("");
+  h+=`<p><b>المجموع: ${fmt(total)}</b></p>`;
+  if(!me)h+=`<button class="btn w" onclick="openLogin()">سجّل دخولك لإتمام الطلب</button>`;
+  else h+=`<b>طريقة الدفع</b><div class="pay">${Object.entries(PAYS).map(([k,v])=>`<div class="pm ${pay===k?"on":""}" onclick="pay='${k}';openCart()">${v.i}${v.n}</div>`).join("")}</div><div class="card" style="margin:8px 0">${pay==="qi"?(data.settings.qi?"حوّل المبلغ لكي كارد رقم: <b>"+esc(data.settings.qi)+"</b>":"راجع رقم كي كارد مع الإدارة."):"تعليمات الدفع: "+esc(data.settings[pay]||"راجع الإدارة للحصول على التفاصيل.")}</div><input id="cr" placeholder="${pay==="qi"?"رقم العملية / آخر 4 أرقام":"رقم الكارت أو مرجع الدفع"}"><button class="btn w" onclick="order()">تأكيد الطلب</button>`;
+ }
+ modal(h+`<p id="cmsg" class="mu"></p><button class="btn g w" onclick="closeM()">إغلاق</button>`);
+}
+function qty(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];save();render();openCart()}
+function order(){
+ const ref=$("#cr")?.value.trim(),m=$("#cmsg");if(!ref){m.textContent="أدخل بيانات الدفع";return}
+ const items=Object.entries(cart).map(([id,n])=>{const p=data.products.find(x=>x.id===id);return p&&{name:p.name,price:p.price,q:n}}).filter(Boolean);
+ if(!items.length){m.textContent="السلة فارغة";return}
+ const total=items.reduce((s,x)=>s+x.price*x.q,0);
+ const id="DS"+Date.now().toString().slice(-8);
+ data.orders.unshift({id,name:me.name,contact:me.id,ctype:me.type,pay,ref,items,total,status:"جديد",ts:Date.now()});
+ cart={};save();render();
+ const dl=data.settings.discord?`<p><a href="${esc(data.settings.discord)}" target="_blank" rel="noopener">فتح سيرفر الدسكورد</a></p>`:"";
+ modal(`<h2 style="margin-top:0">تم تسجيل طلبك على هذا الجهاز</h2><p>رقم الطلب: <b>${id}</b><br>المبلغ: <b>${fmt(total)}</b><br>سيتم مراجعة الدفع يدويا من الإدارة.</p>${dl}<button class="btn w" onclick="closeM()">تمام</button>`);
+}
+async function hash(t){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}
+function renderLogin(a){
+ if(!data.adminReady){a.innerHTML=`<div class="card" style="max-width:390px;margin:35px auto"><h2 style="margin-top:0">إعداد لوحة الإدارة</h2><p class="mu">أنشئ كلمة مرور للإدارة على هذا المتصفح. لا تستخدم كلمة مرور مهمة لأن هذا النظام محلي فقط.</p><input id="p1" type="password" placeholder="كلمة مرور جديدة"><input id="p2" type="password" placeholder="تأكيد كلمة المرور"><button class="btn w" onclick="setupAdmin()">إنشاء كلمة المرور</button><p id="lm2" class="mu"></p></div>`}
+ else a.innerHTML=`<div class="card" style="max-width:390px;margin:35px auto"><h2 style="margin-top:0">لوحة الإدارة</h2><input id="pw" type="password" placeholder="كلمة السر"><button class="btn w" onclick="login()">دخول</button><p id="lm2" class="mu"></p></div>`;
+}
+async function setupAdmin(){const p=$("#p1").value;if(p.length<6){$("#lm2").textContent="كلمة المرور لازم تكون 6 أحرف على الأقل";return}if(p!==$("#p2").value){$("#lm2").textContent="كلمتا المرور غير متطابقتين";return}data.adminHash=await hash(p);data.adminReady=true;save();isAdmin=true;render()}
+async function login(){if(await hash($("#pw").value)===data.adminHash){isAdmin=true;render()}else $("#lm2").textContent="كلمة السر غلط"}
+function renderAdmin(a){
+ const T=(k,l)=>`<button class="btn ${tab===k?"":"g"}" onclick="tab='${k}';render()">${l}</button>`;
+ let h=`<h2 style="margin-top:0">لوحة الإدارة</h2><div class="tabs">${T("orders","الطلبات ("+data.orders.length+")")}${T("products","المنتجات والعروض")}${T("set","الإعدادات")}<button class="btn g" onclick="isAdmin=false;render()">خروج</button></div>`;
+ if(tab==="orders"){
+  h+=data.orders.length?data.orders.map(o=>`<div class="card" style="margin-bottom:10px"><div class="row" style="border:0"><b>${esc(o.name)}</b><span class="tag">${esc(o.status)}</span></div><div class="mu">${esc(o.ctype==="discord"?"Discord":"Email")}: ${esc(o.contact)} · ${esc((PAYS[o.pay]||{}).n||"")}: <b>${esc(o.ref)}</b></div><div>${(o.items||[]).map(i=>esc(i.name)+" ×"+i.q).join("، ")}</div><div><b>${fmt(o.total)}</b> <span class="mu">${new Date(o.ts).toLocaleString("ar-IQ")}</span></div><div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap">${["جديد","قيد التجهيز","تم التوصيل","ملغي"].map(s=>`<button class="btn g sm" onclick="setSt('${esc(o.id)}','${s}')">${s}</button>`).join("")}<button class="btn g sm" onclick="delO('${esc(o.id)}')">حذف</button></div></div>`).join(""):`<p class="mu">ماكو طلبات.</p>`;
+ }else if(tab==="set"){
+  h+=`<div class="card"><b>إعدادات المتجر</b><input id="sd" placeholder="رابط الدسكورد" value="${esc(data.settings.discord)}"><input id="sqi" placeholder="رقم كي كارد لاستقبال الدفع" value="${esc(data.settings.qi)}"><input id="sas" placeholder="ملاحظة آسيا" value="${esc(data.settings.asia)}"><input id="sat" placeholder="ملاحظة أثير" value="${esc(data.settings.ather)}"><input id="sit" placeholder="ملاحظة آيتونز" value="${esc(data.settings.itunes)}"><button class="btn w" onclick="saveS()">حفظ</button><p class="mu">الإعدادات تحفظ محليا على هذا المتصفح.</p></div><div class="card" style="margin-top:12px"><b>نسخة احتياطية</b><p class="mu">صدّر المنتجات والطلبات والإعدادات أو استورد نسخة سابقة.</p><button class="btn g" onclick="backup()">تصدير البيانات</button> <label class="btn g" for="restoreFile">استيراد نسخة</label><input id="restoreFile" type="file" accept="application/json" style="display:none" onchange="restore(event)"></div>`;
+ }else{
+  h+=`<div class="card"><b>إضافة منتج</b><input id="an" placeholder="اسم المنتج"><input id="ac" placeholder="القسم (مثال: منتجات الدسكورد)"><input id="at" placeholder="شارة (اختياري)"><input id="ap" type="number" min="1" placeholder="السعر بالدينار العراقي"><input id="ao" type="number" min="0" placeholder="السعر قبل الخصم (اختياري)"><label class="mu">صورة المنتج (اختياري)</label><input id="af" type="file" accept="image/*"><button class="btn w" onclick="addP()">إضافة المنتج</button></div><h2>المنتجات الحالية</h2>`;
+  if(!data.products.length)h+=`<button class="btn g" onclick="seed()">إضافة منتجات تجريبية</button>`;
+  h+=data.products.map(p=>`<div class="row"><span>${esc(p.name)}<br><span class="mu">${fmt(p.price)}${p.old>p.price?" (كان "+fmt(p.old)+")":""}</span></span><span style="display:flex;gap:6px"><button class="btn g sm" onclick="offerP('${esc(p.id)}')">عرض</button><button class="btn g sm" onclick="delP('${esc(p.id)}')">حذف</button></span></div>`).join("");
+ }
+ a.innerHTML=h;
+}
+function setSt(id,s){const o=data.orders.find(x=>x.id===id);if(o)o.status=s;save();render()}
+function delO(id){if(confirm("حذف الطلب؟")){data.orders=data.orders.filter(x=>x.id!==id);save();render()}}
+function delP(id){if(confirm("حذف المنتج؟")){data.products=data.products.filter(x=>x.id!==id);save();render()}}
+function saveS(){data.settings={discord:$("#sd").value.trim(),qi:$("#sqi").value.trim(),asia:$("#sas").value.trim(),ather:$("#sat").value.trim(),itunes:$("#sit").value.trim()};save();alert("تم حفظ الإعدادات");render()}
+async function compressImage(file){
+ return new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const c=document.createElement("canvas"),scale=Math.min(1,900/Math.max(im.width,im.height));c.width=Math.round(im.width*scale);c.height=Math.round(im.height*scale);c.getContext("2d").drawImage(im,0,0,c.width,c.height);resolve(c.toDataURL("image/jpeg",.78))};im.onerror=reject;im.src=r.result};r.onerror=reject;r.readAsDataURL(file)});
+}
+async function addP(){
+ const name=$("#an").value.trim(),price=Number($("#ap").value),old=Number($("#ao").value)||0,f=$("#af").files[0];
+ if(!name||!price||price<1)return alert("اكتب اسم المنتج وسعر صحيح");
+ try{const img=f?await compressImage(f):"";data.products.push({id:"p"+Date.now(),name,price,old,img,cat:$("#ac").value.trim()||"عام",tag:$("#at").value.trim()});save();render()}catch(e){alert("تعذر تحميل الصورة")}
+}
+function offerP(id){const p=data.products.find(x=>x.id===id),v=prompt("السعر الجديد بعد الخصم. اكتب 0 لإلغاء العرض:",p.price);if(v===null)return;const np=Number(v),base=p.old>p.price?p.old:p.price;if(!Number.isFinite(np)||np<0)return alert("السعر غير صحيح");if(np===0){p.price=base;p.old=0}else{p.old=base;p.price=np}save();render()}
+function seed(){[["نيترو ثلاث شهور",9000,12000,"منتجات الدسكورد","تسليم فوري"],["بوستات دسكورد",7000,0,"منتجات الدسكورد",""],["اشتراك نتفلكس",15000,18000,"الاشتراكات الرقمية",""],["أعضاء دسكورد",20000,0,"منتجات الدسكورد",""]].forEach(([name,price,old,cat,tag],i)=>data.products.push({id:"demo"+Date.now()+i,name,price,old,cat,tag,img:""}));save();render()}
+function backup(){const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="demon-store-backup.json";a.click();URL.revokeObjectURL(url)}
+function restore(e){const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const x=JSON.parse(r.result);if(!Array.isArray(x.products)||!Array.isArray(x.orders)||!x.settings)throw Error();data={...data,...x};save();alert("تم استيراد النسخة");render()}catch(err){alert("ملف النسخة غير صالح")}};r.readAsText(f)}
+addEventListener("hashchange",render);
+load();render();
+</script>
+</body>
+</html>
